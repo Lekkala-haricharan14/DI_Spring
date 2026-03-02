@@ -1,0 +1,6 @@
+package springj;
+
+public interface PaymentService {
+
+    void pay(double amount);
+}

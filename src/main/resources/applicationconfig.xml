@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="msg" class="java.lang.String">
+    <constructor-arg value="Hello, Spring!"/>
+</bean>
+<bean id="helloBean" class="springj.HelloService">
+    <constructor-arg name="message" ref="msg"/>
+</bean>
+<!--    <bean id="helloBean" class="springj.HelloService">-->
+<!--        <property name="message" ref="msg"/>-->
+<!--    </bean>-->
+
+    <bean id="upi" class="springj.UPI"/>
+    <bean id="debit" class="springj.DebitCard"/>
+    <bean id="credit" class="springj.CreditCard"/>
+    <bean id="exp" class="springj.ExpenseTracker">
+<!--        <constructor-arg name="paymentService" ref="upi"/>-->
+<!--        <property name="paymentService" ref="upi"/>-->
+
+    </bean>
+
+    <bean id="email" class="springj.EmailNotificationService"/>
+    <bean id="wa" class="springj.WhatsApp"/>
+
+
+</beans>
